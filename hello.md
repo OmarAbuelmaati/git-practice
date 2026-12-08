@@ -1,1 +1,1 @@
-# I am leaning to use git!
+# I am learning to use git!
